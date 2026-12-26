@@ -8,6 +8,7 @@
         "build.zig.zon",
         "src",
         "LICENSE",
+        "CHANGELOG.md",
         "README.md",
         "CONTRACT.md",
         "DOCS.md",
