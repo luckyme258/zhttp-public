@@ -1,0 +1,56 @@
+{
+ "when": "2026-12-23 01:54:07",
+ "server_side": {
+  "/ping": {
+   "n": 2050,
+   "p50_us": 108.0,
+   "p95_us": 256.0,
+   "p99_us": 2263.0,
+   "max_us": 35353.0
+  },
+  "/json": {
+   "n": 500,
+   "p50_us": 373.0,
+   "p95_us": 404.0,
+   "p99_us": 584.0,
+   "max_us": 13103.0
+  },
+  "/static/app.js": {
+   "n": 500,
+   "p50_us": 716.0,
+   "p95_us": 778.0,
+   "p99_us": 935.0,
+   "max_us": 13451.0
+  },
+  "/upload": {
+   "n": 100,
+   "p50_us": 2968.0,
+   "p95_us": 3234.0,
+   "p99_us": 4105.0,
+   "max_us": 4105.0
+  }
+ },
+ "verdict": {
+  "ping_p50_us": {
+   "value": 108.0,
+   "limit": 200.0,
+   "pass": true
+  },
+  "json_p95_us": {
+   "value": 404.0,
+   "limit": 3000.0,
+   "pass": true
+  },
+  "static_p95_us": {
+   "value": 778.0,
+   "limit": 2000.0,
+   "pass": true
+  },
+  "upload_p95_us": {
+   "value": 3234.0,
+   "limit": 12000.0,
+   "pass": true
+  }
+ },
+ "all_pass": true
+}

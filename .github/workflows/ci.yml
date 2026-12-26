@@ -1,0 +1,44 @@
+name: ci
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Zig 0.17.1
+        uses: mlugg/setup-zig@v2
+        with:
+          version: 0.17.1
+
+      - name: zig version
+        run: zig version
+
+      - name: unit tests
+        run: zig build test
+
+      - name: build all examples
+        run: zig build -Doptimize=ReleaseSafe
+
+      - name: smoke run ping example (linux/macos only)
+        if: runner.os != 'Windows'
+        run: |
+          ./zig-out/bin/ping &
+          PID=$!
+          for i in $(seq 1 50); do
+            if curl -fsS http://127.0.0.1:8099/ping > /tmp/ping.out 2>/dev/null; then break; fi
+            sleep 0.2
+          done
+          cat /tmp/ping.out
+          grep -q pong /tmp/ping.out
+          kill $PID

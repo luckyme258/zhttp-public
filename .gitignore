@@ -1,0 +1,12 @@
+.zig-cache/
+zig-out/
+
+likebox/tools/__pycache__/
+likebox/fixtures/work.db
+bench/results/_*.log
+likebox/fixtures/backups/
+bench/results/_*.err
+bench/tmp/
+bench/__pycache__/
+_ac.txt
+bench/results/_ac*.txt

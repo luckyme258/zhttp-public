@@ -1,0 +1,73 @@
+{
+ "when": "2026-12-25 17:14:11",
+ "server_side": {
+  "/static/app.js": {
+   "n": 501,
+   "p50_us": 452.0,
+   "p95_us": 504.0,
+   "p99_us": 674.0,
+   "max_us": 723.0,
+   "body_wait_p95_us": 0.0
+  },
+  "/json": {
+   "n": 501,
+   "p50_us": 132.0,
+   "p95_us": 149.0,
+   "p99_us": 161.0,
+   "max_us": 256.0,
+   "body_wait_p95_us": 0.0
+  },
+  "/ping": {
+   "n": 2050,
+   "p50_us": 35.0,
+   "p95_us": 44.0,
+   "p99_us": 49.0,
+   "max_us": 122.0,
+   "body_wait_p95_us": 0.0
+  },
+  "/upload": {
+   "n": 100,
+   "p50_us": 328.0,
+   "p95_us": 376.0,
+   "p99_us": 425.0,
+   "max_us": 425.0,
+   "body_wait_p95_us": 2965.0
+  },
+  "/load": {
+   "n": 2000,
+   "p50_us": 35.0,
+   "p95_us": 44.0,
+   "p99_us": 51.0,
+   "max_us": 119.0,
+   "body_wait_p95_us": 0.0
+  }
+ },
+ "verdict": {
+  "ping_p50_us": {
+   "value": 35.0,
+   "limit": 200.0,
+   "pass": true
+  },
+  "json_p95_us": {
+   "value": 149.0,
+   "limit": 3000.0,
+   "pass": true
+  },
+  "static_p95_us": {
+   "value": 504.0,
+   "limit": 2000.0,
+   "pass": true
+  },
+  "upload_p95_us": {
+   "value": 376.0,
+   "limit": 12000.0,
+   "pass": true
+  },
+  "load8_p95_us": {
+   "value": 44.0,
+   "limit": 5000.0,
+   "pass": true
+  }
+ },
+ "all_pass": true
+}

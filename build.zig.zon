@@ -1,0 +1,16 @@
+.{
+    .name = .zhttp,
+    .version = "0.10.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xc37cdddde426c60c,
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+        "CONTRACT.md",
+        "DOCS.md",
+        "docs",
+    },
+}

@@ -1,0 +1,87 @@
+{
+ "base": "http://127.0.0.1:8098",
+ "when": "2026-12-23 02:05:49",
+ "tcp_connect_close_ms": 0.563,
+ "ping": {
+  "n": 2000,
+  "p50": 1365.3,
+  "p95": 2403.2,
+  "p99": 19970.9,
+  "max": 105019.7,
+  "mean": 1972.952
+ },
+ "json": {
+  "bytes": 106511,
+  "n": 500,
+  "p50": 1.491,
+  "p95": 2.044,
+  "p99": 2.776,
+  "max": 19.378,
+  "mean": 1.591
+ },
+ "static": {
+  "bytes": 104978,
+  "n": 500,
+  "p50": 2.127,
+  "p95": 4.878,
+  "p99": 32.819,
+  "max": 249.629,
+  "mean": 3.37
+ },
+ "upload": {
+  "body_bytes": 684526,
+  "n": 100,
+  "p50": 4.138,
+  "p95": 18.017,
+  "p99": 115.347,
+  "max": 115.347,
+  "mean": 7.515
+ },
+ "load8": {
+  "n": 2000,
+  "p50": 4.313,
+  "p95": 18.587,
+  "p99": 35.987,
+  "max": 169.421,
+  "mean": 6.526
+ },
+ "rss": {
+  "before_mb": 2.54,
+  "after_first_pass_mb": 2.54,
+  "after_10k_mb": 2.49,
+  "growth_mb": -0.05
+ },
+ "verdict": {
+  "ping_p50_us": {
+   "value": 802.3,
+   "limit": 200.0,
+   "pass": false
+  },
+  "json_p95_ms": {
+   "value": 1.481,
+   "limit": 3.0,
+   "pass": true
+  },
+  "static_p95_ms": {
+   "value": 4.315,
+   "limit": 2.0,
+   "pass": false
+  },
+  "upload_p95_ms": {
+   "value": 17.454,
+   "limit": 12.0,
+   "pass": false
+  },
+  "load8_p95_ms": {
+   "value": 18.024,
+   "limit": 5.0,
+   "pass": false
+  },
+  "rss_growth_mb": {
+   "value": -0.05,
+   "limit": 1.0,
+   "pass": true
+  }
+ },
+ "all_pass": false
+}
